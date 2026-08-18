@@ -1,12 +1,5 @@
 # 🎨 Atividade de Pesquisa: Tipografia e Cores na Web
 
-> **Escola SENAI "A. Jacob Lafer"**  
-> **Curso:** Técnico de Desenvolvimento de Sistemas  
-> **Turma:** 1ID-DS  
-> **Componente Curricular:** Tipografia e Cores  
-> **Professores:** Raul, Denis, Andre  
-> **Data:** 18/08/2026  
-
 ---
 
 ## 👥 Integrantes do Grupo
